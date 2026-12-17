@@ -66,6 +66,7 @@ jobs:
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
+          EDGE_HOSTS: “cf.vvhan.com:443,www.speedtest.net:443,my.vultr.com:443,hzytjy.cn:443,xiaoqi.de:443,cdn.7zz.cn:443,cf.777791.xyz:443,sci-hub.al:443,www.epicgames.com:443,jquery.com:443,singapore.com:443,www.hugedomains.com:443,redis.io:443,www.moc.gov.tw:443”
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
 
